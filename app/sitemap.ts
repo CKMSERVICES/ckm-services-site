@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/constants";
 import { locations } from "@/lib/locations";
+import { servicePages } from "@/lib/servicePages";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.75,
     })),
+    ...servicePages.map((service) => ({ url: `${siteConfig.url}/services/${service.slug}`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 })), { url: `${siteConfig.url}/nettoyage-hauts-de-seine-92`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.85 },
     {
       url: `${siteConfig.url}/blog`,
       lastModified: new Date(),

@@ -5,6 +5,7 @@ const quickLinks = [
   { href: "#services", label: "Services" },
   { href: "#why-us", label: "À Propos" },
   { href: "/blog", label: "Blog" },
+  { href: "/nettoyage-hauts-de-seine-92", label: "Services & zones (92)" },
   { href: "/faq", label: "FAQ" },
   { href: "#quote", label: "Contact" },
 ];

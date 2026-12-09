@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import { siteConfig } from "@/lib/constants";
+import { articles } from "@/lib/articles";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
 };
 
 const posts = [
+  ...articles.map(({ slug, title, excerpt, date, readingTime }) => ({ slug, title, excerpt, date, readingTime })),
   {
     slug: "prix-nettoyage-professionnel-ile-de-france",
     title:

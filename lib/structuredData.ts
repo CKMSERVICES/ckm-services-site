@@ -1,4 +1,5 @@
 import { siteConfig, services, faqs, googleRating } from "./constants";
+import { locations } from "./locations";
 
 export function localBusinessSchema() {
 return {
@@ -8,6 +9,7 @@ return {
 name: siteConfig.name,
 image: `${siteConfig.url}/og-image.jpg`,
 url: siteConfig.url,
+sameAs: ["https://www.facebook.com/profile.php?id=61561096117419"],
 telephone: siteConfig.phone,
 email: siteConfig.email,
 priceRange: "$$",
@@ -19,10 +21,7 @@ addressRegion: siteConfig.address.state,
 postalCode: siteConfig.address.zip,
 addressCountry: siteConfig.address.country,
 },
-areaServed: siteConfig.serviceAreas.map((city) => ({
-"@type": "City",
-name: city,
-})),
+areaServed: locations.map((l) => ({ "@type": "City", name: l.name })),
 openingHoursSpecification: {
 "@type": "OpeningHoursSpecification",
 dayOfWeek: [

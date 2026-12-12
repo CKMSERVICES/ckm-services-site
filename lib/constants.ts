@@ -3,7 +3,7 @@ name: "CKM Services",
 shortName: "CKM",
 tagline: "Le nettoyage pro, sans la paperasse",
 description:
-"Nettoyage commercial premium et entretien de locaux pour bureaux, commerces et sites industriels en Île-de-France.",
+"Entreprise de nettoyage de bureaux, commerces et copropriétés à Nanterre et dans les Hauts-de-Seine (92). Devis gratuit sous 24h, sans engagement long.",
 url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.ckmservices.fr",
 phone: "06 82 56 88 44",
 phoneHref: "+33682568844",
@@ -133,7 +133,7 @@ url: "https://www.google.com/maps/search/?api=1&query=CKM+Services+Nanterre",
 // trustPoints / siteConfig) — utilisés dans la bande de stats du site.
 export const stats = [
 { value: "24h", label: "Délai de Devis" },
-{ value: "10", label: "Villes Couvertes en Île-de-France" },
+{ value: "18", label: "Villes Couvertes en Île-de-France" },
 { value: "0", label: "Engagement Long" },
 { value: "100%", label: "Produits Écologiques Certifiés" },
 ];

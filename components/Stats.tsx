@@ -17,15 +17,21 @@ const hasDecimal = numberPart.includes(".");
 
 const ref = useRef<HTMLSpanElement>(null);
 const inView = useInView(ref, { once: true, margin: "-10% 0px" });
-const motionValue = useMotionValue(0);
+// Valeur finale dès le rendu serveur (Google / IA / sans JS), puis
+// animation depuis 0 quand le bloc entre dans l'écran.
+const motionValue = useMotionValue(target);
 const spring = useSpring(motionValue, { duration: 1.1, bounce: 0 });
 const display = useTransform(spring, (v) =>
 hasDecimal ? v.toFixed(1) : Math.round(v).toString()
 );
 
 useEffect(() => {
-if (inView) motionValue.set(target);
-}, [inView, motionValue, target]);
+if (inView) {
+motionValue.jump(0);
+spring.jump(0);
+motionValue.set(target);
+}
+}, [inView, motionValue, spring, target]);
 
 if (!match) {
 // Pas de préfixe numérique (ne devrait pas arriver avec les données

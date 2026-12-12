@@ -15,13 +15,17 @@ import { googleRating } from "@/lib/constants";
 function AnimatedRating() {
 const ref = useRef<HTMLSpanElement>(null);
 const inView = useInView(ref, { once: true, margin: "-10% 0px" });
-const motionValue = useMotionValue(0);
+const motionValue = useMotionValue(googleRating.value);
 const spring = useSpring(motionValue, { duration: 1.2, bounce: 0 });
 const display = useTransform(spring, (v) => v.toFixed(1));
 
 useEffect(() => {
-if (inView) motionValue.set(googleRating.value);
-}, [inView, motionValue]);
+if (inView) {
+motionValue.jump(0);
+spring.jump(0);
+motionValue.set(googleRating.value);
+}
+}, [inView, motionValue, spring]);
 
 return <motion.span ref={ref}>{display}</motion.span>;
 }
@@ -29,13 +33,17 @@ return <motion.span ref={ref}>{display}</motion.span>;
 function AnimatedReviewCount() {
 const ref = useRef<HTMLSpanElement>(null);
 const inView = useInView(ref, { once: true, margin: "-10% 0px" });
-const motionValue = useMotionValue(0);
+const motionValue = useMotionValue(googleRating.count);
 const spring = useSpring(motionValue, { duration: 1.2, bounce: 0 });
 const display = useTransform(spring, (v) => Math.round(v));
 
 useEffect(() => {
-if (inView) motionValue.set(googleRating.count);
-}, [inView, motionValue]);
+if (inView) {
+motionValue.jump(0);
+spring.jump(0);
+motionValue.set(googleRating.count);
+}
+}, [inView, motionValue, spring]);
 
 return <motion.span ref={ref}>{display}</motion.span>;
 }

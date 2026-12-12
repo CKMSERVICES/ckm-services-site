@@ -113,6 +113,10 @@ export default function ContactForm() {
 
       if (!response.ok) throw new Error("Request failed");
 
+      // Conversion Google Analytics : une demande de devis envoyée.
+      const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+      w.gtag?.("event", "generate_lead", { form_name: "devis", currency: "EUR", value: 1 });
+
       setStatus("success");
       reset();
     } catch (error) {

@@ -31,7 +31,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Nettoyage Commercial Premium`,
+    default: `Nettoyage de Bureaux à Nanterre et dans les Hauts-de-Seine (92) | ${siteConfig.name}`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     url: siteConfig.url,
-    title: `${siteConfig.name} | Nettoyage Commercial Premium`,
+    title: `Nettoyage de Bureaux à Nanterre et dans les Hauts-de-Seine (92) | ${siteConfig.name}`,
     description: siteConfig.description,
     siteName: siteConfig.name,
     images: [
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} | Nettoyage Commercial Premium`,
+    title: `Nettoyage de Bureaux à Nanterre et dans les Hauts-de-Seine (92) | ${siteConfig.name}`,
     description: siteConfig.description,
     images: ["/og-image.jpg"],
   },

@@ -111,9 +111,9 @@ export const servicePages: ServicePage[] = [
   {
     slug: "nettoyage-commerces",
     name: "Nettoyage de commerces",
-    title: "Nettoyage de Commerces et Boutiques (92)",
+    title: "Nettoyage de Locaux Commerciaux à Nanterre et dans le 92",
     metaDescription:
-      "Entretien de commerces, boutiques, cabinets et agences dans le 92 : passages avant ouverture ou après fermeture, vitrines impeccables. Devis sous 24h.",
+      "Nettoyage de locaux commerciaux, boutiques et cabinets à Nanterre et dans le 92 : avant ouverture ou après fermeture, vitrines impeccables. Devis gratuit sous 24h.",
     intro:
       "Une vitrine qui brille et une surface de vente propre donnent envie d'entrer : nous entretenons vos commerces avant l'ouverture ou après la fermeture, pour ne jamais gêner vos clients.",
     forWho: [

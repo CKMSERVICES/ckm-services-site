@@ -31,7 +31,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Nettoyage Commercial Premium`,
+    default: "Entreprise de Nettoyage à Nanterre (92) | CKM Services",
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     url: siteConfig.url,
-    title: `${siteConfig.name} | Nettoyage Commercial Premium`,
+    title: "Entreprise de Nettoyage à Nanterre (92) | CKM Services",
     description: siteConfig.description,
     siteName: siteConfig.name,
     images: [
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} | Nettoyage Commercial Premium`,
+    title: "Entreprise de Nettoyage à Nanterre (92) | CKM Services",
     description: siteConfig.description,
     images: ["/og-image.jpg"],
   },

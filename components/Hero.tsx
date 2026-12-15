@@ -72,7 +72,11 @@ export default function Hero() {
           className="mt-6 max-w-xl text-balance text-lg text-white/80"
         >
           Bureaux, commerces et sites industriels : des programmes de
-          nettoyage écologiques, méticuleux, chaque jour.
+          nettoyage écologiques, méticuleux, chaque jour. Spécialiste du{" "}
+          <a href="/nettoyage-bureaux/nanterre" className="font-semibold text-white underline decoration-white/40 underline-offset-4 hover:decoration-white">
+            nettoyage de bureaux à Nanterre
+          </a>{" "}
+          et dans les Hauts-de-Seine.
         </motion.p>
 
         <motion.div

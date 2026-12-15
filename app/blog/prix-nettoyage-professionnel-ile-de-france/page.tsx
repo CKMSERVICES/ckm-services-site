@@ -122,7 +122,7 @@ const categories = [
   {
     name: "Entretien régulier (bureaux, commerces, parties communes)",
     m2: "1,80 € à 2,80 € HT/m² par passage",
-    hourly: "20 € à 26 € HT/heure en régie",
+    hourly: "25 € à 30 € HT/heure en régie",
     note: "Tarif dégressif au-delà de 150-200 m². Fréquence type : 1 à 3 passages par semaine selon l'activité.",
   },
   {

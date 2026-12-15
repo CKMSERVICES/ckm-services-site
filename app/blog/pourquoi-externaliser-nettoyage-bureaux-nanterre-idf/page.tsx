@@ -116,7 +116,7 @@ const faqs = [
   {
     question: "Combien coûte le nettoyage de bureaux en Île-de-France ?",
     answer:
-      "Pour un entretien régulier, comptez généralement entre 1,80 € et 2,80 € HT/m² par passage, ou 20 € à 26 € HT/heure en régie selon la fréquence et la surface. Le tarif exact dépend de l'état des lieux, du nombre de passages et des prestations incluses — c'est pourquoi un devis personnalisé reste la meilleure façon d'avoir un chiffrage fiable.",
+      "Pour un entretien régulier, comptez généralement entre 1,80 € et 2,80 € HT/m² par passage, ou 25 € à 30 € HT/heure en régie selon la fréquence et la surface. Le tarif exact dépend de l'état des lieux, du nombre de passages et des prestations incluses — c'est pourquoi un devis personnalisé reste la meilleure façon d'avoir un chiffrage fiable.",
   },
   {
     question: "Faut-il s'engager sur une longue durée ?",

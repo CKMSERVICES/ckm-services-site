@@ -40,7 +40,7 @@ export const articles: Article[] = [
         ],
         bullets: [
           "Entretien régulier au m² : de 1,80 € à 2,80 € HT par m² et par passage",
-          "Entretien en régie horaire : de 20 € à 26 € HT de l'heure",
+          "Entretien en régie horaire : de 25 € à 30 € HT de l'heure",
           "Lavage des vitres des parties communes : de 3 € à 5 € HT par m²",
           "Nettoyage ponctuel des extérieurs au nettoyeur haute pression : de 3 € à 6 € HT par m²",
         ],
@@ -49,7 +49,7 @@ export const articles: Article[] = [
         heading: "Exemple de budget pour un immeuble type",
         paragraphs: [
           "Prenons un immeuble avec un hall, un ascenseur et cinq étages, entretenu deux fois par semaine, avec un passage d'environ 1h30 à chaque fois. Cela représente environ 13 heures par mois.",
-          "Sur la base de 20 € à 26 € HT de l'heure, le budget se situe donc autour de 260 € à 340 € HT par mois, hors options comme la sortie des conteneurs ou le lavage des vitres. Un immeuble plus grand, avec plusieurs halls ou un parking, demandera naturellement plus de temps.",
+          "Sur la base de 25 € à 30 € HT de l'heure, le budget se situe donc autour de 325 € à 390 € HT par mois, hors options comme la sortie des conteneurs ou le lavage des vitres. Un immeuble plus grand, avec plusieurs halls ou un parking, demandera naturellement plus de temps.",
         ],
       },
       {
@@ -75,7 +75,7 @@ export const articles: Article[] = [
       {
         question: "Quel est le prix moyen du nettoyage d'une copropriété dans le 92 ?",
         answer:
-          "Chez CKM Services, l'entretien régulier se facture de 1,80 € à 2,80 € HT par m² et par passage, ou de 20 € à 26 € HT de l'heure. Pour un immeuble de cinq étages entretenu deux fois par semaine, comptez environ 260 € à 340 € HT par mois, hors options.",
+          "Chez CKM Services, l'entretien régulier se facture de 1,80 € à 2,80 € HT par m² et par passage, ou de 25 € à 30 € HT de l'heure. Pour un immeuble de cinq étages entretenu deux fois par semaine, comptez environ 325 € à 390 € HT par mois, hors options.",
       },
       {
         question: "Le devis est-il gratuit ?",

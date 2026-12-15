@@ -4,6 +4,7 @@ import { siteConfig } from "@/lib/constants";
 const quickLinks = [
   { href: "#services", label: "Services" },
   { href: "#why-us", label: "À Propos" },
+  { href: "/tarifs", label: "Tarifs" },
   { href: "/blog", label: "Blog" },
   { href: "/nettoyage-hauts-de-seine-92", label: "Services & zones (92)" },
   { href: "/faq", label: "FAQ" },

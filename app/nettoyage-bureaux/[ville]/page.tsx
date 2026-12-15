@@ -17,6 +17,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import { siteConfig, services, faqs } from "@/lib/constants";
+import { getLocationExtras } from "@/lib/locationExtras";
 import { locations, getLocation } from "@/lib/locations";
 
 const iconMap = { Building2, Sparkles, AppWindow, ClipboardCheck, HardHat, Droplets, Wind };
@@ -33,8 +34,12 @@ export function generateMetadata({
   const location = getLocation(params.ville);
   if (!location) return {};
 
-  const title = `Nettoyage de Bureaux à ${location.name} (${location.zip})`;
-  const description = `Entretien de bureaux, commerces et locaux professionnels à ${location.name}. Devis gratuit sous 24h, sans engagement long, produits écologiques certifiés.`;
+  const title = location.slug === "nanterre"
+    ? "Nettoyage de Bureaux à Nanterre (92000) – Entreprise Locale"
+    : `Nettoyage de Bureaux à ${location.name} (${location.zip})`;
+  const description = location.slug === "nanterre"
+    ? "Entreprise de nettoyage basée à Nanterre : entretien de bureaux dès 25 € HT/h, sans engagement, 1er mois à l'essai. Devis gratuit sous 24h. ☎ 06 82 56 88 44"
+    : `Entretien de bureaux, commerces et locaux professionnels à ${location.name}. Devis gratuit sous 24h, sans engagement long, produits écologiques certifiés.`;
 
   return {
     title,
@@ -50,6 +55,7 @@ export default function VillePage({ params }: { params: { ville: string } }) {
   if (!location) notFound();
 
   const title = `Nettoyage de Bureaux à ${location.name}`;
+  const extras = getLocationExtras(location.slug);
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -86,7 +92,8 @@ export default function VillePage({ params }: { params: { ville: string } }) {
       question: location.localFaqQuestion,
       answer: location.localFaqAnswer,
     },
-    ...faqs.slice(0, 2),
+    ...(extras?.faqs ?? []),
+    ...faqs.slice(0, extras?.faqs?.length ? 1 : 2),
   ];
 
   return (
@@ -150,6 +157,34 @@ export default function VillePage({ params }: { params: { ville: string } }) {
             </div>
           </div>
         </section>
+
+        {(extras?.sections?.length || extras?.pricing?.length) ? (
+          <section className="bg-white pt-20">
+            <div className="mx-auto max-w-4xl space-y-10 px-6 lg:px-8">
+              {extras?.sections?.map((section) => (
+                <div key={section.heading}>
+                  <h2 className="font-display text-2xl font-semibold text-sapphire-900">{section.heading}</h2>
+                  <p className="mt-3 text-lg leading-relaxed text-slate-600">{section.text}</p>
+                </div>
+              ))}
+              {extras?.pricing?.length ? (
+                <div className="rounded-2xl border border-sapphire-100 bg-sapphire-50/60 p-6 sm:p-8">
+                  <h2 className="font-display text-2xl font-semibold text-sapphire-900">
+                    Tarifs du nettoyage de bureaux à {location.name}
+                  </h2>
+                  <ul className="mt-4 space-y-2 text-slate-700">
+                    {extras?.pricing.map((line) => (
+                      <li key={line} className="flex gap-3">
+                        <span className="mt-2 h-2 w-2 shrink-0 rounded-full bg-orange-400" aria-hidden="true" />
+                        {line}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+            </div>
+          </section>
+        ) : null}
 
         <section className="bg-white py-20">
           <div className="mx-auto max-w-5xl px-6 lg:px-8">

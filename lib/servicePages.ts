@@ -40,7 +40,7 @@ export const servicePages: ServicePage[] = [
       ],
     pricing: [
       "Entretien régulier : de 1,80 € à 2,80 € HT/m² par passage, dégressif au-delà de 150-200 m²",
-      "En régie horaire : de 20 € à 26 € HT/h",
+      "En régie horaire : de 25 € à 30 € HT/h",
       "Fréquence conseillée : 1 à 3 passages par semaine selon votre activité",
       ],
     faqs: [
@@ -86,7 +86,7 @@ export const servicePages: ServicePage[] = [
       ],
     pricing: [
       "Entretien régulier : de 1,80 € à 2,80 € HT/m² par passage",
-      "En régie horaire : de 20 € à 26 € HT/h",
+      "En régie horaire : de 25 € à 30 € HT/h",
       "Forfait mensuel établi après description de l'immeuble (nombre d'étages, ascenseurs, fréquence)",
       ],
     faqs: [
@@ -132,7 +132,7 @@ export const servicePages: ServicePage[] = [
       ],
     pricing: [
       "Entretien régulier : de 1,80 € à 2,80 € HT/m² par passage",
-      "En régie horaire : de 20 € à 26 € HT/h",
+      "En régie horaire : de 25 € à 30 € HT/h",
       "Vitrines : à partir de 3 € HT/m², minimum d'intervention conseillé de 60 à 80 €",
       ],
     faqs: [

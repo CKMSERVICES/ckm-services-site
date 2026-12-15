@@ -34,12 +34,9 @@ export function generateMetadata({
   const location = getLocation(params.ville);
   if (!location) return {};
 
-  const title = location.slug === "nanterre"
-    ? "Nettoyage de Bureaux à Nanterre (92000) – Entreprise Locale"
-    : `Nettoyage de Bureaux à ${location.name} (${location.zip})`;
-  const description = location.slug === "nanterre"
-    ? "Entreprise de nettoyage basée à Nanterre : entretien de bureaux dès 25 € HT/h, sans engagement, 1er mois à l'essai. Devis gratuit sous 24h. ☎ 06 82 56 88 44"
-    : `Entretien de bureaux, commerces et locaux professionnels à ${location.name}. Devis gratuit sous 24h, sans engagement long, produits écologiques certifiés.`;
+  const extras = getLocationExtras(location.slug);
+  const title = extras?.metaTitle ?? `Nettoyage de Bureaux à ${location.name} (${location.zip})`;
+  const description = extras?.metaDescription ?? `Entretien de bureaux, commerces et locaux professionnels à ${location.name}. Devis gratuit sous 24h, sans engagement long, produits écologiques certifiés.`;
 
   return {
     title,

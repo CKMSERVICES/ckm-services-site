@@ -177,6 +177,10 @@ export default function VillePage({ params }: { params: { ville: string } }) {
                       </li>
                     ))}
                   </ul>
+                  <Link href="/tarifs" className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-sapphire-700 hover:underline">
+                    Voir tous nos tarifs et des exemples de budgets
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
                 </div>
               ) : null}
             </div>

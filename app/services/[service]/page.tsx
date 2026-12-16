@@ -200,7 +200,10 @@ return (
   </ul>
   <p className="mx-auto mt-6 max-w-2xl text-center text-sm text-slate-500">
   Tarifs donnés à titre indicatif, hors taxes. Le prix final dépend de la surface, de l&apos;état
-  des locaux, de la fréquence et des horaires : il est confirmé dans votre devis gratuit.
+  des locaux, de la fréquence et des horaires : il est confirmé dans votre devis gratuit.{" "}
+  <Link href="/tarifs" className="font-semibold text-sapphire-700 hover:underline">
+  Voir tous nos tarifs
+  </Link>
   </p>
   </div>
   </ScrollReveal>
